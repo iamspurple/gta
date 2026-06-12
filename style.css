@@ -1,0 +1,180 @@
+@font-face {
+  font-family: "Vipnagorgialla";
+  src: url(/assets/font/VipnagorgiallaRg-Regular.woff2);
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Helvetica Neue";
+  src: url(/assets/font/HelveticaNeue-Roman.woff2);
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: inherit;
+  color: inherit;
+  font-weight: 400;
+}
+
+html {
+  font-size: max(10px, 1.1111vw);
+}
+
+.pts-modal {
+  display: none;
+  font-family: "Vipnagorgialla";
+  color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: url(/assets/image/background.png) center/cover no-repeat;
+  padding: 3.125rem 2.75rem;
+}
+
+.pts-modal.open {
+  display: block;
+}
+
+.blur {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #121e2870;
+  backdrop-filter: blur(10px);
+}
+
+h2 {
+  text-transform: uppercase;
+  font-size: 2.625rem;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.close-button {
+  position: absolute;
+  background: none;
+  border: none;
+  top: 2.75rem;
+  right: 2.75rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+.pts-body {
+  display: flex;
+  gap: 0.9375rem;
+}
+
+.pts-card {
+  width: 23.75rem;
+  height: 20.3125rem;
+  padding: 2.5rem 1.75rem;
+  background-color: #0d161f96;
+  border: 0.5px solid #424b54;
+  border-radius: 0.125rem;
+  backdrop-filter: blur(5px);
+}
+
+.pts-card.flex {
+  width: 28.625rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.875rem;
+}
+
+dl {
+  display: flex;
+  flex-direction: column;
+  gap: 1.875rem;
+  width: 100%;
+}
+
+dt {
+  font-size: 0.75rem;
+  font-family: "Helvetica Neue";
+  color: #acacac;
+  text-transform: uppercase;
+}
+
+dd {
+  text-wrap: nowrap;
+  font-size: 1.25rem;
+  width: 100%;
+}
+
+.info,
+.owners-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.owners {
+  padding-top: 1.1875rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.125rem;
+}
+
+.info {
+  padding-bottom: 1.875rem;
+  border-bottom: 0.5px solid #b1b1b1;
+}
+
+.parameters {
+  width: 25.125rem;
+  overflow-y: scroll;
+  max-height: 11.25rem;
+  font-size: 0.8125rem;
+}
+
+.parameters::-webkit-scrollbar {
+  width: 0.3125rem;
+}
+
+.parameters::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.parameters::-webkit-scrollbar-thumb {
+  background: #acacac;
+  border-radius: 0.1875rem;
+}
+
+.parameters::-webkit-scrollbar-button {
+  display: none;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .parameters {
+    scrollbar-width: thin;
+    scrollbar-color: #acacac rgba(255, 255, 255, 0.1);
+  }
+}
+
+.parameters li {
+  margin-right: 1.5625rem;
+  text-wrap: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding-block: 0.625rem;
+  border-top: 0.5px solid #b1b1b1;
+}
+
+.parameters li:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}

@@ -1,0 +1,176 @@
+@font-face {
+  font-family: "Vipnagorgialla";
+  src: url(/assets/font/VipnagorgiallaRg-Regular.woff2);
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Helvetica Neue";
+  src: url(/assets/font/HelveticaNeue-Roman.woff2);
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: inherit;
+  color: inherit;
+  font-weight: 400;
+}
+
+.pts-modal {
+  display: none;
+  font-family: "Vipnagorgialla";
+  color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: url(/assets/image/background.png) center/cover no-repeat;
+  padding: 50px 44px;
+}
+
+.pts-modal.open {
+  display: block;
+}
+
+.blur {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #121e2870;
+  backdrop-filter: blur(10px);
+}
+
+h2 {
+  text-transform: uppercase;
+  font-size: 42px;
+  margin-bottom: 32px;
+  position: relative;
+}
+
+.close-button {
+  position: absolute;
+  background: none;
+  border: none;
+  top: 44px;
+  right: 44px;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+.pts-body {
+  display: flex;
+  gap: 15px;
+}
+
+.pts-card {
+  width: 380px;
+  height: 325px;
+  padding: 40px 28px;
+  background-color: #0d161f96;
+  border: 0.5px solid #424b54;
+  border-radius: 2px;
+  backdrop-filter: blur(5px);
+}
+
+.pts-card.flex {
+  width: 458px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+dl {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 100%;
+}
+
+dt {
+  font-size: 12px;
+  font-family: "Helvetica Neue";
+  color: #acacac;
+  text-transform: uppercase;
+}
+
+dd {
+  text-wrap: nowrap;
+  font-size: 20px;
+  width: 100%;
+}
+
+.info,
+.owners-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.owners {
+  padding-top: 19px;
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+}
+
+.info {
+  padding-bottom: 30px;
+  border-bottom: 0.5px solid #b1b1b1;
+}
+
+.parameters {
+  width: 402px;
+  overflow-y: scroll;
+  max-height: 180px;
+  font-size: 13px;
+}
+
+.parameters::-webkit-scrollbar {
+  width: 5px;
+}
+
+.parameters::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.parameters::-webkit-scrollbar-thumb {
+  background: #acacac;
+  border-radius: 3px;
+}
+
+.parameters::-webkit-scrollbar-button {
+  display: none;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .parameters {
+    scrollbar-width: thin;
+    scrollbar-color: #acacac rgba(255, 255, 255, 0.1);
+  }
+}
+
+.parameters li {
+  margin-right: 25px;
+  text-wrap: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-block: 10px;
+  border-top: 0.5px solid #b1b1b1;
+}
+
+.parameters li:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
